@@ -1,0 +1,6 @@
+{
+  "name": "Retail Sales Intelligence App",
+  "description": "Retail BI dashboard with KPI metrics, visual charts, multi-level filters, and AI-powered business summaries of sales data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
